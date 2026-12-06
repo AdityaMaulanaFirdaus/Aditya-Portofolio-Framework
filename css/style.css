@@ -1,0 +1,13 @@
+/* CSS tambahan di luar Bootstrap */
+html { scroll-behavior: smooth; }
+section, footer { scroll-margin-top: 70px; }
+
+/* Foto di Hero dan About: tampil utuh (tidak dipotong), ukuran dikecilkan */
+.hero-img, .about-img { display: block; width: 100%; max-width: 360px; height: auto; margin-left: auto; margin-right: auto; }
+
+/* Gambar card Portfolio: tampil utuh sesuai ukuran asli (tidak dipotong) */
+.card-img-top { width: 100%; height: auto; }
+
+/* Footer: label kontak sejajar */
+.footer-label { display: inline-block; min-width: 70px; }
+.footer-link:hover { color: #fff !important; }
